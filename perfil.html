@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Perfil</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px 16px;
+            background: #eef2f7;
+            font-family: Arial, sans-serif;
+            color: #263445;
+        }
+
+        .volver {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #263c65;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+
+        .volver:hover {
+            background: #172744;
+        }
+
+        .contenedor {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .perfil {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+        }
+
+        .portada {
+            height: 170px;
+            background: linear-gradient(120deg, #263c65, #3688c9);
+        }
+
+        .usuario {
+            text-align: center;
+            padding: 0 25px 25px;
+        }
+
+        .foto {
+            width: 125px;
+            height: 125px;
+            border-radius: 50%;
+            border: 6px solid white;
+            object-fit: cover;
+            margin-top: -65px;
+            background: #dce8f5;
+        }
+
+        .usuario h1 {
+            margin: 10px 0 5px;
+        }
+
+        .usuario p {
+            color: #78879a;
+            margin: 5px;
+        }
+
+        .nivel {
+            display: inline-block;
+            background: #e4efff;
+            color: #2865b0;
+            padding: 8px 18px;
+            border-radius: 20px;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        .contenido {
+            padding: 25px;
+        }
+
+        .contenido h2 {
+            font-size: 20px;
+            margin-bottom: 18px;
+        }
+
+        .informacion {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .dato {
+            background: #f5f7fb;
+            padding: 18px;
+            border-radius: 12px;
+        }
+
+        .dato span {
+            display: block;
+            color: #8290a2;
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+
+        .dato strong {
+            font-size: 16px;
+        }
+
+        .estadisticas {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .estadistica {
+            padding: 22px 10px;
+            text-align: center;
+            border-radius: 14px;
+            background: #f0f5ff;
+        }
+
+        .estadistica:nth-child(2) {
+            background: #f2edff;
+        }
+
+        .estadistica:nth-child(3) {
+            background: #fff3e6;
+        }
+
+        .estadistica h3 {
+            font-size: 28px;
+            margin: 0 0 8px;
+        }
+
+        .estadistica p {
+            font-size: 13px;
+            color: #68778b;
+            margin: 0;
+        }
+
+        .progreso {
+            margin-top: 30px;
+        }
+
+        .barra {
+            height: 13px;
+            background: #e6ebf2;
+            border-radius: 20px;
+            overflow: hidden;
+            margin-top: 12px;
+        }
+
+        .relleno {
+            width: 75%;
+            height: 100%;
+            background: linear-gradient(90deg, #2878ca, #50b5ed);
+            border-radius: 20px;
+        }
+
+        .porcentaje {
+            text-align: right;
+            color: #2878ca;
+            font-weight: bold;
+            margin-top: 8px;
+        }
+
+        @media(max-width: 550px) {
+            .informacion {
+                grid-template-columns: 1fr;
+            }
+
+            .estadisticas {
+                grid-template-columns: 1fr;
+            }
+
+            .portada {
+                height: 130px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <a href="index.html" class="volver">
+        ← Volver al inicio
+    </a>
+
+    <div class="perfil">
+
+        <div class="portada"></div>
+
+        <div class="usuario">
+            <img
+                class="foto"
+                src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+                alt="Foto de perfil">
+
+            <h1>Emmanuel Cortez</h1>
+            <p>Estudiante | Miembro desde 2026</p>
+
+            <div class="nivel">
+                ⭐ Nivel 5 - Avanzado
+            </div>
+        </div>
+
+        <div class="contenido">
+
+            <h2>Información personal</h2>
+
+            <div class="informacion">
+
+                <div class="dato">
+                    <span>Nombre completo</span>
+                    <strong>Emmanuel Cortez</strong>
+                </div>
+
+                <div class="dato">
+                    <span>Correo electrónico</span>
+                    <strong>emmanuel@gmail.com</strong>
+                </div>
+
+                <div class="dato">
+                    <span>Nombre de usuario</span>
+                    <strong>@emmanuelcortez</strong>
+                </div>
+
+                <div class="dato">
+                    <span>Estado de cuenta</span>
+                    <strong>Activo</strong>
+                </div>
+
+            </div>
+
+            <h2 style="margin-top:30px;">
+                Mis estadísticas
+            </h2>
+
+            <div class="estadisticas">
+
+                <div class="estadistica">
+                    <h3>75%</h3>
+                    <p>Progreso total</p>
+                </div>
+
+                <div class="estadistica">
+                    <h3>1250</h3>
+                    <p>Experiencia XP</p>
+                </div>
+
+                <div class="estadistica">
+                    <h3>12 🔥</h3>
+                    <p>Días de racha</p>
+                </div>
+
+            </div>
+
+            <div class="progreso">
+
+                <h2>Progreso de aprendizaje</h2>
+
+                <p>Tu avance general</p>
+
+                <div class="barra">
+                    <div class="relleno"></div>
+                </div>
+
+                <div class="porcentaje">
+                    75% completado
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+

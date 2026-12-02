@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.contenedor {
+    width: 900px;
+    max-width: 90%;
+
+    margin: 60px auto;
+
+    background-color: white;
+
+    padding: 40px;
+
+    border-radius: 20px;
+}
+
+/* PALABRA NUEVA */
+
+.palabra-nueva {
+    color: #8e44ad;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    margin-bottom: 12px;
+}
+
+/* PREGUNTA */
+
+h1 {
+    font-size: 32px;
+    color: #443939;
+
+    margin-bottom: 35px;
+}
+
+/* LAS TRES OPCIONES */
+
+.opciones {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+}
+
+/* TARJETA */
+
+.opcion {
+    width: 220px;
+    height: 230px;
+
+    background-color: rgb(204, 235, 214);
+
+    border: 2px solid #d9d9d9;
+
+    border-radius: 15px;
+
+    padding: 10px;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+/* IMAGEN */
+
+.opcion img {
+    width: 196px;
+    height: 170px;
+
+    object-fit: contain;
+
+    border-radius: 10px;
+
+    display: block;
+
+    margin: auto;
+}
+
+/* NOMBRE */
+
+.opcion p {
+    font-size: 18px;
+
+    font-weight: bold;
+
+    color: #333;
+
+    margin-top: 8px;
+}
+
+/* CUANDO PASAS EL MOUSE */
+
+.opcion:hover {
+    border-color: #8e44ad;
+
+    background-color: #faf5fc;
+
+    transform: translateY(-3px);
+}
+
+button{
+    color: #333;
+    background-color: chartreuse;
+    display: block;
+    margin: 35px auto 0;
+} 
+.card audio {
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 20px;
+}

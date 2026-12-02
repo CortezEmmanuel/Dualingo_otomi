@@ -1,0 +1,9 @@
+#menu-lateral {
+    position: fixed;
+    width: 250px;
+    height: 100%;
+    background: #deb6eb;
+    transition: left 0.3s ease;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 24px;
+}
